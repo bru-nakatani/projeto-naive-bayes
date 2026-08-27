@@ -1,0 +1,6 @@
+ID_Teste,Nome,Frequencia,Media_Notas,Atividades_Entregues,Auxilio_Financeiro,Trabalha,Historico_Reprovacao,Defasagem,Modalidade
+1,Ana (baixo risco),Alta,Boa,Alto,Auxilio_parcial,Nao,Nunca_reprovou,Idade_tipica,Presencial
+2,Bruno (alto risco - reprovacao),Alta,Insuficiente,Baixo,Sem_auxilio,Nao,Reprovou_2mais,Idade_tipica,Presencial
+3,Carla (alto risco - abandono),Baixa,Regular,Baixo,Sem_auxilio,Sim,Nunca_reprovou,Defasagem_alta,EAD
+4,Diego (ambiguo - aprovado vs reprovado),Media,Regular,Medio,Auxilio_parcial,Nao,Reprovou_1x,Idade_tipica,Hibrido
+5,Elisa (ambiguo - reprovado vs abandono),Media,Insuficiente,Medio,Auxilio_parcial,Sim,Reprovou_1x,Defasagem_leve,EAD
